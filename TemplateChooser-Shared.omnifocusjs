@@ -1,7 +1,7 @@
 /*{
     "type": "action",
     "targets": ["omnifocus"],
-    "author": "Template Chooser contributors",
+    "author": "Robby Burns",
     "identifier": "org.community.omnifocus.template-chooser.shared",
     "version": "1.2.1",
     "description": "Choose from pre-made TaskPaper templates with dynamic date placeholders",
